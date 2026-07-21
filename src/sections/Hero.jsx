@@ -98,7 +98,7 @@ export default function Hero() {
           <div className="profile-image-container">
             <div className="animated-ring"></div>
             <img 
-              src="/images/profile.jpg" 
+              src={`${import.meta.env.BASE_URL}images/profile.jpg`}
               alt={profileData.name} 
               className="profile-image"
               onError={(e) => {
